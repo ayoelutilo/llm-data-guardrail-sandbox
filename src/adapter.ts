@@ -10,3 +10,5 @@ import type { SanitizedQuery } from "./types.js";
 export interface DataAdapter<TRecord extends Record<string, unknown> = Record<string, unknown>> {
   execute(query: SanitizedQuery): Promise<TRecord[]>;
 }
+
+// Refinement.
