@@ -72,3 +72,5 @@ await guardrail.execute({
 `rowLimit` in this example will be clamped to `500`.
 
 - Changelog: minor updates.
+
+- Changelog: minor updates.
