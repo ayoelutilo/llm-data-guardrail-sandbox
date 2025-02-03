@@ -27,3 +27,5 @@ Implement a policy-first guardrail engine with these components:
   - Identifier strictness blocks unconventional naming conventions.
 
 - Changelog: minor updates.
+
+- Changelog: minor updates.
