@@ -25,3 +25,5 @@ Implement a policy-first guardrail engine with these components:
 - Trade-offs:
   - Sanitization is conservative and may alter user text values.
   - Identifier strictness blocks unconventional naming conventions.
+
+- Changelog: minor updates.
