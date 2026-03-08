@@ -12,3 +12,5 @@ export interface DataAdapter<TRecord extends Record<string, unknown> = Record<st
 }
 
 // Refinement.
+
+// Refinement.
