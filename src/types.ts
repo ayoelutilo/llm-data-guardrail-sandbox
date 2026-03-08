@@ -78,7 +78,3 @@ export interface AuditEvent {
 }
 
 export type AuditSink = (event: AuditEvent) => void;
-
-// Refinement.
-
-// Refinement.

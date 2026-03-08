@@ -11,7 +11,3 @@ export {
   type QueryRequest,
   type SanitizedQuery
 } from "./types.js";
-
-// Refinement.
-
-// Refinement.

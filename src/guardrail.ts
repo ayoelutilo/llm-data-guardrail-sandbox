@@ -254,7 +254,3 @@ export class DataGuardrail<TRecord extends Record<string, unknown> = Record<stri
     throw new PolicyViolationError(`Blocked by policy: ${message}`, event);
   }
 }
-
-// Refinement.
-
-// Refinement.
